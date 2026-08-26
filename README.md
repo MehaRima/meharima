@@ -39,10 +39,11 @@ Building [@SysteMetic](https://github.com/SysteMetic-by-Saheli-Basu) 🚀
 → [Explore the vision](https://sahelibasu23.github.io/index.html#publishing)
 
 ---
-
+<!--
 ### 📊 GitHub
 
-![GitHub followers](https://img.shields.io/github/followers/MehaRima?style=flat&logo=github&label=Followers)
+  ![GitHub followers](https://img.shields.io/github/followers/MehaRima?style=flat&logo=github&label=Followers) 
+-->
 
 ---
 
