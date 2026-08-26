@@ -43,9 +43,8 @@ Building [@SysteMetic](https://github.com/SysteMetic-by-Saheli-Basu) 🚀
 ### 📊 GitHub
 
   ![GitHub followers](https://img.shields.io/github/followers/MehaRima?style=flat&logo=github&label=Followers) 
--->
-
 ---
+-->
 
 ### 💡 A little about me
 
