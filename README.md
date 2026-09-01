@@ -29,7 +29,7 @@ Designing and improving systems that connect **people, processes, and technology
 - 🧪 Building and sharing experiments through GitHub
 
 ---
-
+<!--
 ### 🚀 Current focus
 
 **SysteMetic** — exploring practical ways to make systems, workflows, and knowledge work better.
@@ -39,6 +39,7 @@ Designing and improving systems that connect **people, processes, and technology
 → [Explore the vision](https://sahelibasu23.github.io/index.html#publishing)
 
 ---
+-->
 <!--
 ### 📊 GitHub
 
