@@ -4,7 +4,7 @@ Designing and improving systems that connect **people, processes, and technology
 
 **Learning & Assessment · Operations · Applied AI Workflows**
 
-Building [@SysteMetic](https://github.com/SysteMetic-by-Saheli-Basu) 🚀
+<!-- Building [@SysteMetic](https://github.com/SysteMetic-by-Saheli-Basu) 🚀-->
 
 *I love to learn and share what I learn.*
 
