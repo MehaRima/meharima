@@ -42,6 +42,8 @@ Designing and improving systems that connect **people, processes, and technology
 
 → [Topmate](https://topmate.io/saheli_basu)
 
+→ [Consulting via Payhip](https://payhip.com/SysteMeticLearning/collection/consulting-strategy-solutions)
+
 ---
 -->
 <!--
