@@ -38,6 +38,10 @@ Designing and improving systems that connect **people, processes, and technology
 
 → [Explore the vision](https://sahelibasu23.github.io/index.html#publishing)
 
+→ [Contra](https://contra.com/saheli_basu_ii72r1bo/services)
+
+→ [Topmate](https://topmate.io/saheli_basu)
+
 ---
 -->
 <!--
